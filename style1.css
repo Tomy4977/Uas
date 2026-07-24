@@ -1,0 +1,162 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', Arial, sans-serif;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+
+.login-container{
+    width:100%;
+    max-width:420px;
+    padding:40px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    border:1px solid rgba(255,255,255,.3);
+}
+
+
+.login-header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.login-header h2{
+    color:#fff;
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.login-header p{
+    color:#eee;
+    font-size:15px;
+}
+
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    color:#fff;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.input-group input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:rgba(255,255,255,.9);
+    font-size:15px;
+    transition:.3s;
+}
+
+.input-group input:focus{
+    outline:none;
+    box-shadow:0 0 10px rgba(255,255,255,.7);
+    transform:scale(1.02);
+}
+
+
+.btn-login{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-login:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,114,255,.4);
+}
+
+
+.login-footer{
+    margin-top:20px;
+    text-align:center;
+    color:#fff;
+}
+
+.login-footer a{
+    color:#ffe082;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.login-footer a:hover{
+    text-decoration:underline;
+}
+
+
+.materi-section{
+    margin-top:30px;
+    border-top:1px solid rgba(255,255,255,.3);
+    padding-top:25px;
+}
+
+.materi-section p{
+    color:#fff;
+    text-align:center;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+
+.btn-materi{
+    display:block;
+    width:100%;
+    padding:12px;
+    margin-bottom:12px;
+    text-align:center;
+    text-decoration:none;
+    color:white;
+    border-radius:10px;
+    background:linear-gradient(45deg,#ff9966,#ff5e62);
+    transition:.3s;
+    font-weight:bold;
+}
+
+.btn-materi:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(255,94,98,.4);
+}
+
+
+.btn-kembali{
+    display:block;
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    text-align:center;
+    text-decoration:none;
+    color:white;
+    border-radius:10px;
+    background:linear-gradient(45deg,#43cea2,#185a9d);
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn-kembali:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(24,90,157,.4);
+}

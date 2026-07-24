@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-header">
+            <h2>SIGN IN</h2>
+        </div>
+        
+        <form id="formLogin">
+            <div class="input-group">
+                <label for="username">Username / Email</label>
+                <input type="text" id="username" placeholder="Masukkan username Anda" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Masukkan password Anda" required>
+            </div>
+            
+            <button type="submit" class="btn-login">Masuk</button>
+        </form>
+
+        <div class="login-footer">
+            <p>Belum punya akun? <a href="Index.html">Daftar di sini</a></p>
+        </div>
+
+        
+
+    <script>
+        document.getElementById('formLogin').addEventListener('submit', function(event) {
+            // Mencegah halaman refresh otomatis
+            event.preventDefault(); 
+            
+            // Mengambil teks yang diketik di kolom
+            let user = document.getElementById('username').value;
+            let pass = document.getElementById('password').value;
+            
+            // Cek kondisi: Jika username "admin" dan password "1234"
+            if(user === "Tomytio" && pass === "443322") {
+                alert("Selamat datang, Admin! Login berhasil.");
+                window.location.href = "UTS.html"; 
+            } else {
+                // Jika salah, munculkan peringatan
+                alert("Maaf, Username atau Password salah! Silakan coba lagi."); 
+            }
+        });
+    </script>
+
+</body>
+</html>
